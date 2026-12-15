@@ -1,0 +1,274 @@
+﻿ID,Domain,Phylum,Class,Order,Family,Genus,Species,completeness,contamination,strain_heterogeneity,size,N50
+Sg_S0113_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,58.93,1.44,50,1612891,2975
+Sg_S0116_2,d__Bacteria,p__Deinococcota,c__Deinococci,o__Deinococcales,f__Thermaceae,g__Thermus,s__Thermus scotoductus,57.83,4.45,23.08,1287475,1630
+Sg_S0116_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales_A,f__Alteromonadaceae,g__Pararheinheimera,s__,86,1.28,36.36,3305738,4845
+Sg_S0116_9,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Cloacibacterium,s__,85.72,2.99,30,2642933,3950
+Sg_S0117_10,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Caulobacterales,f__Caulobacteraceae,g__Phenylobacterium,s__,99.84,3.26,13.33,4444328,73620
+Sg_S0117_12,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Sphingobacteriales,f__Sphingobacteriaceae,g__Pedobacter,s__,68.13,2.59,31.25,2305265,2384
+Sg_S0117_14,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Ottowia,s__Ottowia sp018060485,88.7,4.25,64.71,2983256,5253
+Sg_S0117_15,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,81.32,4.86,90.91,2134496,5469
+Sg_S0117_16,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Acidovorax,s__Acidovorax temperans,62.07,4.53,63.33,2375465,1732
+Sg_S0117_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Micavibrionales,f__UBA2020,g__JAEXMB01,s__,82.77,2.42,20,2060769,7131
+Sg_S0117_6,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Micavibrionales,f__UBA2020,g__UBA2020,s__,78.61,0,0,2306870,8398
+Sg_S0117_7,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingomonas,s__,95.36,1.9,33.33,4195469,21730
+Sg_S0117_8,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Beijerinckiaceae,g__JAJXWB01,s__,61.44,0.65,25,3064183,3513
+Sg_S0117_9,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__,78.91,1.72,25,2134097,3038
+Sg_S0122_3,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Rothia,s__Rothia dentocariosa,86.46,1.16,66.67,2182782,21652
+Sg_S0123_1,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Xanthobacteraceae,g__Azorhizobium,s__,78.21,2,25,4434017,2906
+Sg_S0123_4,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__,60.16,0.47,50,1667941,2088
+Sg_S0125_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,81.13,3.6,8.33,3118269,2859
+Sg_S0127_1,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Kocuria,s__,87.87,0.77,50,2264892,4849
+Sg_S0127_10,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Pseudoxanthomonas_A,s__Pseudoxanthomonas_A mexicana,99.83,1.55,10,3824435,83124
+Sg_S0127_13,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Dermatophilaceae,g__Marihabitans,s__Marihabitans melonis,71.04,2.05,42.86,2104699,2110
+Sg_S0127_2,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__,99.29,0.07,0,2693630,87861
+Sg_S0127_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E oleovorans,97.73,1.92,60,4610690,16064
+Sg_S0127_9,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__CALTWN01,f__CALTWN01,g__CALTWN01,s__CALTWN01 sp943913205,87.77,1.74,0,1042682,6707
+Sg_S1112_2,d__Bacteria,p__Bacillota_A,c__Clostridia,o__Tissierellales,f__Peptoniphilaceae,g__Fenollaria,s__Fenollaria massiliensis,66.26,1.63,0,1073845,3536
+Sg_S1112_4,d__Bacteria,p__Bacillota_A,c__Clostridia,o__Tissierellales,f__Peptoniphilaceae,g__Ezakiella,s__Ezakiella coagulans,83.45,2.91,20,1358974,3846
+Sg_S1113_10,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium granulosum,77.65,2.96,54.55,1515324,2314
+Sg_S1113_11,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__,55.75,3.96,35.71,1381350,1520
+Sg_S1113_8,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Dermatophilaceae,g__Janibacter_A,s__Janibacter_A massiliensis,63.03,1.75,40,1384065,1934
+Sg_S1115_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter parvus,90.54,1.03,100,2646866,31450
+Sg_S1115_19,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingomonas,s__Sphingomonas leidyi,99.89,2.42,0,5217049,203547
+Sg_S1115_20,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus endophyticus,91.08,2.08,66.67,2373764,26554
+Sg_S1115_21,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Caulobacterales,f__Caulobacteraceae,g__Brevundimonas,s__Brevundimonas diminuta_B,98.3,1.09,100,2942333,22229
+Sg_S1115_4,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Dietzia,s__Dietzia maris,84.67,2.65,50,3020644,10574
+Sg_S1115_5,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Beijerinckiaceae,g__Camelimonas,s__,77.46,0.28,33.33,3399093,5868
+Sg_S1115_6,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus hominis,68.8,4.4,17.78,2319785,3536
+Sg_S1115_7,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Pseudochrobactrum,s__,75.08,2.41,28.57,2669840,2969
+Sg_S1115_9,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,98.28,0.49,0,2317589,42348
+Sg_S1116_11,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Dietzia,s__Dietzia aerolata,93.53,0,0,3478764,135936
+Sg_S1116_12,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Pseudochrobactrum,s__,60.08,1.92,16.67,2076110,2009
+Sg_S1116_2,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Empedobacter,s__Empedobacter falsenii,96.24,1.08,100,3169850,11878
+Sg_S1116_4,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Microbacteriaceae,g__Microbacterium,s__Microbacterium aurum,99.37,0.51,0,2944316,128392
+Sg_S1116_8,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Dermatophilaceae,g__Janibacter,s__Janibacter indicus,96.77,0.54,100,3277688,24469
+Sg_S1116_9,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Elizabethkingia,s__Elizabethkingia miricola,85.04,3.23,100,3559117,4941
+Sg_S1117_4,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Microbacteriaceae,g__Gulosibacter,s__,99.22,0,0,2448661,112240
+Sg_S1117_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Rhodocyclaceae,g__Tepidiphilus,s__Tepidiphilus succinatimandens,62.92,1.67,20,1367241,2268
+Sg_S1122_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Phyllobacterium,s__Phyllobacterium calauticae,56.13,0.87,50,2875810,1924
+Sg_S1125_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter guillouiae,99.89,1.46,0,4651654,184345
+Sg_S1126_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A cinereus,71.55,0.86,100,1263046,2385
+Sg_S1126_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Phyllobacterium,s__Phyllobacterium calauticae,76.89,2.33,33.33,3825364,2756
+Sg_S1126_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,60.31,1.47,8.33,2123177,1948
+Sg_S1213_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter nosocomialis,94.9,1.04,85.71,3828216,17549
+Sg_S1213_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Pandoraea,s__Pandoraea sp018971155,92.21,2.18,27.27,3989156,10339
+Sg_S1213_9,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium modestum,95.35,2.53,71.43,2584238,15632
+Sg_S1215_1,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium acnes,72.16,1.46,33.33,1829620,2333
+Sg_S1216_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter guillouiae,68,2.74,18.75,3199162,2059
+Sg_S1222_3,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus epidermidis,86.84,2.1,81.25,2060561,7196
+Sg_S1222_4,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus capitis,55.98,1.81,13.33,1750939,2476
+Sg_S1222_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__QFNR01,s__QFNR01 sp003248485,59.89,1.39,0,840580,2605
+Sg_S1223_11,d__Bacteria,p__Deinococcota,c__Deinococci,o__Deinococcales,f__Thermaceae,g__Thermus,s__Thermus scotoductus,95.15,1.06,25,1928932,20275
+Sg_S1223_13,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Corynebacterium,s__Corynebacterium sanguinis,89.11,3.87,56.25,1950150,6830
+Sg_S1223_15,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Enterobacter,s__Enterobacter kobei,64.06,3.19,27.78,2763462,1920
+Sg_S1223_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Xanthobacteraceae,g__Azorhizobium,s__,100,0.32,0,5807733,355947
+Sg_S1223_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Rhodocyclaceae,g__Tepidiphilus,s__Tepidiphilus succinatimandens,95.85,2.02,91.67,2066342,19821
+Sg_S1223_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,62.53,1.56,100,1452758,2345
+Sg_S1225_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Thermomonas,s__,66.23,3.33,30,1895576,2146
+Sg_S1225_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Epilithonimonas,s__Epilithonimonas vandammei,57.76,4.29,0,2022575,1760
+Sg_S1226_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A cinereus,69.91,3,57.14,1827765,1664
+Sg_S5113_11,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Enterobacter,s__Enterobacter kobei,66.79,2.03,21.74,2773967,1941
+Sg_S5113_8,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus saprophyticus,98.89,0.02,100,2546605,50905
+Sg_S5113_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales_A,f__Pasteurellaceae,g__Haemophilus_D,s__Haemophilus_D parainfluenzae,90.17,2.51,70.59,1768646,4762
+Sg_S5114_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingobium,s__Sphingobium yanoikuyae,75.32,2.45,9.09,3288434,2602
+Sg_S5115_4,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Bacteroidales,f__Bacteroidaceae,g__Alloprevotella,s__Alloprevotella sp015259235,83.98,2.75,30,2130286,3539
+Sg_S5116_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_C,g__Achromobacter,s__Achromobacter insuavis,83.63,1.47,25,5075751,5200
+Sg_S5117_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingobium,s__Sphingobium yanoikuyae,56.24,1.72,18.18,2827346,1898
+Sg_S5121_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E fluorescens_AN,99.12,0.85,0,6999587,87494
+Sg_S5122_5,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Corynebacterium,s__Corynebacterium matruchotii,97.85,0.22,0,2866530,38695
+Sg_S5123_11,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,60.22,1.12,25,1314619,1729
+Sg_S5123_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas maltophilia_AJ,72.15,2.28,35.29,3196353,2482
+Sg_S5123_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Enterobacter,s__Enterobacter kobei,98.62,0.83,45.45,4790550,22221
+Sg_S5124_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__QFNR01,s__QFNR01 sp003248485,87.01,1.68,28.57,1190448,8415
+Sg_S5124_5,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Streptococcaceae,g__Streptococcus,s__Streptococcus oralis,88.51,4.7,69.23,1642555,12721
+Sg_S5124_6,d__Bacteria,p__Bacillota_C,c__Negativicutes,o__Veillonellales,f__Veillonellaceae,g__Veillonella,s__Veillonella parvula_A,68.28,1.22,20,1294481,2324
+Sg_S5125_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Diplorickettsiales,f__Diplorickettsiaceae,g__,s__,71.37,0,0,992049,314418
+Sg_S5125_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas maltophilia_AJ,96.47,1.46,30,4391737,16175
+Sg_S51261_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter junii,56.23,3.88,44.74,1635175,1631
+Sg_S51262_3,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus hominis,70.9,1.92,31.58,1552875,1993
+Sg_S51262_4,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium acnes,55.12,3.2,16.67,1907616,1863
+Sg_S5127_3,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus epidermidis,61.44,4.39,28.57,1717730,2779
+Sg_S5127_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingobium,s__,74.64,4.44,4.17,4539062,2897
+Sg_S5211_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Rhizobium,s__Rhizobium tropici_A,97.73,2.78,5.88,6367816,62579
+Sg_S5211_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter ursingii,88.64,3.12,23.53,2947006,4177
+Sg_S5211_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Herbaspirillum,s__Herbaspirillum aquaticum,99.95,0.4,0,5317841,100924
+Sg_S5212_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Rhizobium,s__Rhizobium tropici_A,71.49,3.29,8.11,5722880,2493
+Sg_S5215_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E azotoformans_A,99.93,0.05,0,6891236,275704
+Sg_S5215_2,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Kocuria,s__Kocuria palustris,82.84,2.87,28.57,2415232,4422
+Sg_S5215_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E alloputida,99.3,1.56,8.33,5983335,162942
+Sg_S5217_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Pantoea,s__Pantoea eucrina,97.79,0.44,50,3892008,160386
+Sg_S5217_10,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Microbacteriaceae,g__Microbacterium,s__,97.14,2.77,21.43,3533592,36052
+Sg_S5217_12,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E ceruminis,64.39,1.75,100,5646959,67257
+Sg_S5217_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Stutzerimonas,s__Stutzerimonas stutzeri,66.56,2.45,38.46,3060214,2552
+Sg_S5217_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Pantoea,s__Pantoea dispersa,97.53,0.12,75,4339539,93095
+Sg_S5217_6,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,85.95,2.03,75,2135934,9258
+Sg_S5217_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_B,s__Pseudomonas_B oryzihabitans,72.41,0.86,100,4604008,16393
+Sg_S5221_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Ochrobactrum,s__Ochrobactrum anthropi,100,0,0,4792970,359834
+Sg_S5222_6,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__Paracoccus,s__Paracoccus marcusii,57.14,1.84,28.57,2086454,1927
+Sg_S5223_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales,f__Enterobacteriaceae,g__Enterobacter,s__Enterobacter kobei,82.24,1.72,48.57,3737535,2803
+Sg_S5224_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Aquabacterium,s__Aquabacterium parvum,72.84,2.63,0,2491140,2033
+Sg_S5225_4,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Aerococcaceae,g__Aerococcus,s__Aerococcus viridans_C,96.37,0.98,0,1923332,21682
+Sg_S5227_2,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Streptomycetales,f__Streptomycetaceae,g__Streptomyces,s__Streptomyces olivaceus,99.57,0,0,7913255,131679
+Sg_S5227_5,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Xanthobacteraceae,g__Azorhizobium,s__,58.62,0.52,50,3461651,1931
+Sg_SCJ11_8,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,69.79,4.75,20,1522957,1910
+Sg_SCJ12_1,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingomonas,s__Sphingomonas sp003355005,58.79,0.79,50,1885055,2985
+Sg_SCJ12_12,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__NS11-12g,f__UKL13-3,g__UBA6183,s__,67.72,1.64,33.33,2208194,2179
+Sg_SCJ12_3,d__Bacteria,p__Bdellovibrionota,c__Bdellovibrionia,o__Bdellovibrionales,f__JAGQZY01,g__JACKAL01,s__,92.86,1.84,0,2831053,13522
+Sg_SCJ12_4,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Crocinitomicaceae,g__M0103,s__,74.8,1.35,33.33,2368691,3106
+Sg_SCJ12_8,d__Bacteria,p__Bdellovibrionota,c__Bacteriovoracia,o__Bacteriovoracales,f__Bacteriovoracaceae,g__,s__,72.47,2.06,20,3081393,2909
+Sg_SCJ21_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A sp002478835,73.18,4.76,68.75,1884659,1755
+Sg_SCJ22_3,d__Bacteria,p__Patescibacteria,c__Saccharimonadia,o__Saccharimonadales,f__UBA10027,g__SDRW01,s__SDRW01 sp007845485,57.12,2.71,0,660233,6499
+Sg_SCJ22_8,d__Bacteria,p__Deinococcota,c__Deinococci,o__Deinococcales,f__Thermaceae,g__Thermus,s__Thermus scotoductus,62.74,2.34,46.15,1366904,1800
+Sg_SCQ11_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria flavescens_B,61.03,4.56,53.12,1347555,2098
+Sg_SCQ11_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,74.18,2.55,13.79,2650817,2437
+Sg_SCQ12_3,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,66.68,0.88,71.43,1457053,2853
+Sg_SDP21_4,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus hominis,97.31,1.46,93.33,2096129,26866
+Sg_SDP21_6,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,66.17,1.44,26.67,1546008,1877
+Sg_SJC12_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria mucosa,58.4,3.92,51.61,1420136,1745
+Sg_SJC21_6,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Ochrobactrum,s__Ochrobactrum anthropi,60.77,1.45,0,2924944,1912
+Sg_SMJ12_10,d__Bacteria,p__Deinococcota,c__Deinococci,o__Deinococcales,f__Thermaceae,g__Thermus,s__Thermus sp000794385,94.28,0.21,100,2064276,36736
+Sg_SMJ12_13,d__Bacteria,p__Chlamydiota,c__Chlamydiia,o__Chlamydiales,f__JAAZZY01,g__JAAZZY01,s__,97.3,1.69,0,1851838,100688
+Sg_SMJ12_14,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingomonas,s__Sphingomonas leidyi,67.84,4.79,10,3289459,2090
+Sg_SMJ12_15,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Cloacibacterium,s__Cloacibacterium normanense,55.49,3.61,41.18,1307572,1738
+Sg_SMJ12_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A cinereus,72.41,4.05,80,2478693,1661
+Sg_SMJ21_2,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Mesorhizobium,s__Mesorhizobium terrae,99.51,0.61,0,5981097,271789
+Sg_SMJ21_3,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingomonas,s__Sphingomonas sp003355005,99.66,0.85,0,3247874,706788
+Sg_SMJ21_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Enterobacterales_A,f__Pasteurellaceae,g__Haemophilus,s__Haemophilus influenzae,85.2,3.32,21.74,1557113,3910
+Sg_SMJ21_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E azotoformans_A,57.33,3.01,36.84,3837370,1805
+Sg_SMJ22_13,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Lawsonella,s__Lawsonella clevelandensis_A,72.8,1.18,0,1265881,3039
+Sg_SMJ22_14,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Epilithonimonas,s__Epilithonimonas vandammei,62.7,4.06,50,1718510,1922
+Sg_SMJ22_2,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Micavibrionales,f__UBA2020,g__JAEXMB01,s__,77.7,2.62,37.5,1994842,3479
+Sg_SMJ22_8,d__Bacteria,p__Chlamydiota,c__Chlamydiia,o__Chlamydiales,f__JAAZZY01,g__,s__,69.62,3.38,0,1198567,2239
+Sg_SRH11_1,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sphingobium,s__Sphingobium yanoikuyae,99.36,0.34,0,4991399,128652
+Sg_SRH11_10,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__,81.8,4.33,44.83,4386273,11435
+Sg_SRH11_11,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__Haematobacter,s__Haematobacter massiliensis,61.98,2.53,0,2765727,3756
+Sg_SRH11_12,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,87.27,3.07,87.5,2129094,5925
+Sg_SRH11_14,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Sphingobacteriales,f__Sphingobacteriaceae,g__Pedobacter,s__,90.86,1.59,50,2999803,7675
+Sg_SRH11_15,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Caulobacterales,f__Caulobacteraceae,g__Phenylobacterium,s__,72.16,2.93,29.41,2996719,4928
+Sg_SRH11_16,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Rhodocyclaceae,g__Tepidiphilus,s__Tepidiphilus succinatimandens,60.87,2.84,33.33,1260272,2091
+Sg_SRH11_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Lysobacter_B,s__,96.07,1.06,20,2164346,59414
+Sg_SRH11_4,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Epilithonimonas,s__Epilithonimonas vandammei,100,0.49,100,3144063,57231
+Sg_SRH12_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Thermomonas,s__,99.62,1.79,66.67,2837647,62834
+Sg_SSP11_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A cinereus,68.37,4.47,80,1867769,1706
+Sg_SSP12_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter baumannii,55.11,1.35,57.14,1519738,3156
+Sg_SSP12_7,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Micrococcaceae,g__Micrococcus,s__Micrococcus luteus,66.34,0.92,35.71,1454693,1843
+Sg_SSQ11_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,75.61,2.31,50,2753792,2664
+Sg_SSQ12_1,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Streptococcaceae,g__Streptococcus,s__,96.26,4.37,77.78,1869986,23742
+Sg_SSQ12_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,59.97,2.87,100,1224562,2433
+Sg_SSQ12_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria mucosa,99.23,0.64,100,2477322,25779
+Sg_SXF11_2,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__JAATGA01,s__,99.09,0.63,0,4412161,120186
+Sg_SXF11_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Ensifer,s__Ensifer sp000799055,80.25,4.2,12.5,5946334,3583
+Sg_SXF11_5,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Cloacibacterium,s__,100,0.25,0,2692355,51782
+Sg_SXF12_6,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Gordonia,s__,88.98,1.41,25,3918711,13291
+Sg_SXF12_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Burkholderia,s__Burkholderia vietnamiensis,100,0,0,6488741,181145
+Sg_SXF22_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,99.59,0.47,0,4028379,406078
+Sg_SYJ12_8,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Phyllobacterium,s__Phyllobacterium calauticae,100,0,0,5125698,389089
+Sg_SYJ12_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Rhodocyclaceae,g__Tepidiphilus,s__Tepidiphilus succinatimandens,58.6,1.65,25,1215563,1957
+Sg_SYJ21_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,73.8,5,100,2095562,2842
+Sg_SYJ21_5,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Xanthobacteraceae,g__Azorhizobium,s__,61.46,2.59,0,3783983,2063
+Sg_SYJ21_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas acidaminiphila,57.65,1.7,9.09,1964701,1786
+Sg_SYJ22_13,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Lawsonella,s__Lawsonella clevelandensis_A,72.99,0.88,0,1337421,2827
+Sg_W0115_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__CU05-9,s__CU05-9 sp943913335,66.77,1.28,23.08,1396121,3070
+Sg_W0116_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,96.26,2.04,83.33,2493755,8116
+Sg_W0117_1,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__,99.18,0.88,33.33,3170069,202279
+Sg_W0117_10,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Bifidobacteriaceae,g__Bifidobacterium,s__Bifidobacterium leopoldii,55.42,3.29,30.77,925506,1902
+Sg_W0117_2,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Sphingomonadales,f__Sphingomonadaceae,g__Sandaracinobacteroides,s__,96.14,1.36,60,3376526,12451
+Sg_W0117_4,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__,65.03,2.53,71.43,1813052,6886
+Sg_W0117_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__CU05-9,s__CU05-9 sp943913335,95,0.34,0,1942325,125509
+Sg_W0117_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Pseudoxanthomonas_A,s__,87.41,3.63,72.41,3011479,9455
+Sg_W0117_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,97.17,1,37.5,3493939,46554
+Sg_W0124_2,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,73.35,2.97,44.44,1608470,2241
+Sg_W0124_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Ochrobactrum,s__Ochrobactrum anthropi,70.11,1.3,66.67,3369113,3462
+Sg_W0124_7,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium granulosum,60.13,2.17,20,1529658,1833
+Sg_W0127_1,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Lactobacillaceae,g__Lactobacillus,s__Lactobacillus iners,92.81,3.18,25,1311197,8119
+Sg_W0127_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,70.48,2.04,60,1535815,1963
+Sg_W0127_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__CALTWN01,f__CALTWN01,g__CALTWN01,s__CALTWN01 sp943913205,63.29,0.47,0,792459,2116
+Sg_W1113_2,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Chryseobacterium,s__Chryseobacterium aquaticum_A,57.11,1.35,25,2067187,2310
+Sg_W1122_2,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Bifidobacteriaceae,g__Bifidobacterium,s__Bifidobacterium swidsinskii,98.17,0.55,50,1398970,27384
+Sg_W1122_6,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus capitis,55.17,0,0,1211354,7327
+Sg_W1124_1,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Lawsonella,s__Lawsonella clevelandensis_A,95.59,0,0,1832362,243248
+Sg_W1124_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Rhodocyclaceae,g__Azonexus,s__,58.32,2.2,0,3073543,4543
+Sg_W1125_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E paracarnis,67.95,0.16,0,6350070,45707
+Sg_W1127_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E juntendi,71.93,3.51,100,4308321,5094
+Sg_W1127_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,58.02,4.1,57.14,1491993,1594
+Sg_W1127_7,d__Bacteria,p__Bacillota,c__Bacilli,o__Staphylococcales,f__Staphylococcaceae,g__Staphylococcus,s__Staphylococcus haemolyticus,87.05,3.68,65.22,2212434,21097
+Sg_W1213_1,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Bacteroidales,f__Bacteroidaceae,g__Prevotella,s__Prevotella timonensis,97.14,1.25,25,3023248,17459
+Sg_W1213_3,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium acnes,100,0,0,2445456,136028
+Sg_W1213_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter johnsonii,71.44,3.88,53.85,2052678,2827
+Sg_W1213_6,d__Bacteria,p__Bacillota_A,c__Clostridia,o__Tissierellales,f__Peptoniphilaceae,g__Anaerococcus,s__,59.88,1.83,25,1348779,2872
+Sg_W1222_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Herbaspirillum,s__Herbaspirillum huttiense,55.15,4.99,3.7,2873589,1700
+Sg_W1223_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A cinereus,55.2,3.9,16.67,1434052,1482
+Sg_W1225_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Herbaspirillum,s__Herbaspirillum huttiense,71.41,2.08,44.44,3647642,3070
+Sg_W1225_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Comamonas,s__Comamonas acidovorans,99.85,0,0,6049447,158207
+Sg_W1225_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E cremoris,99.55,1.38,20,7109537,159049
+Sg_W1227_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Burkholderia,s__Burkholderia contaminans,59.84,2.88,87.5,4707802,2688
+Sg_W1227_10,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Streptococcaceae,g__Streptococcus,s__,98.05,0.76,75,1789042,48938
+Sg_W1227_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Epilithonimonas,s__Epilithonimonas vandammei,79.26,3.47,30,2240990,2888
+Sg_W1227_8,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__Paracoccus,s__,78.07,4.22,31.58,2736933,3722
+Sg_W5111_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter pseudolwoffii,69.29,2.59,100,2568439,9734
+Sg_W5111_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Algoriella,s__,57.88,4.31,0,3778468,2982
+Sg_W5112_2,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,58.39,1.49,40,1329775,1976
+Sg_W5112_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Algoriella,s__Algoriella xinjiangensis,63.26,2.85,60,1484882,1817
+Sg_W5113_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,88.94,3.32,81.82,2094975,4383
+Sg_W5114_1,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Listeriaceae,g__Brochothrix,s__Brochothrix thermosphacta,63.79,0,0,1478992,21391
+Sg_W5114_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter harbinensis,92.91,2.95,77.78,2299891,11310
+Sg_W5114_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Psychrobacter,s__Psychrobacter urativorans_C,97.19,1.09,16.67,2957938,21293
+Sg_W5114_6,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__Flavobacterium sp013294025,91.91,2.4,29.63,3101102,75108
+Sg_W5116_3,d__Bacteria,p__Chlamydiota,c__Chlamydiia,o__Chlamydiales,f__JAAZZY01,g__JAAZZY01,s__,68.4,0,0,1301623,2161
+Sg_W5117_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,55.26,4.05,70.59,2301770,3165
+Sg_W5123_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__,s__,83.57,3.07,50,3256928,3333
+Sg_W5123_11,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,74.47,2.45,33.33,1554295,2121
+Sg_W5123_5,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Caulobacterales,f__Caulobacteraceae,g__Brevundimonas,s__Brevundimonas sp002419815,99.68,0.16,0,2926318,385111
+Sg_W5124_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,85.21,2.99,81.82,1999155,4361
+Sg_W5124_5,d__Bacteria,p__Actinomycetota,c__Coriobacteriia,o__Coriobacteriales,f__Atopobiaceae,g__Fannyhessea,s__Fannyhessea vaginae,63.89,2.62,0,794716,1959
+Sg_W5125_11,d__Bacteria,p__Chlamydiota,c__Chlamydiia,o__Chlamydiales,f__JAAZZY01,g__,s__,58.11,4.62,25,1485965,1805
+Sg_W5125_12,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Burkholderia,s__,55.45,4.14,73.68,4626186,1531
+Sg_W5125_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter junii,94.71,1.99,71.43,2737287,14031
+Sg_W5127_3,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Algoriella,s__Algoriella xinjiangensis,96.42,1.17,100,2649357,5997
+Sg_W5127_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,74.21,3,85.71,1660106,1755
+Sg_W5127_5,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__,55.5,3.45,100,1515132,2414
+Sg_W5212_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,65.58,4.55,70,1506923,1766
+Sg_W5213_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria flava,99.62,0,0,2381248,45046
+Sg_W5214_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria sp001815675,73.09,3.64,47.83,1750471,2245
+Sg_W5222_5,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,62.01,0.74,50,1345155,2050
+Sg_W5224_4,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Streptococcaceae,g__Streptococcus,s__,72.56,4.3,77.42,1247768,4526
+Sg_W5227_1,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Sphingobacteriales,f__Sphingobacteriaceae,g__Sphingobacterium,s__,95.88,1.21,25,4130495,11622
+Sg_W5227_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Comamonas,s__Comamonas jiangduensis,94.69,2.63,41.67,3137054,9591
+Sg_W5227_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Psychrobacter,s__Psychrobacter faecalis,67.45,4.52,70,1890607,2441
+Sg_W5227_7,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Aerococcaceae,g__Aerococcus,s__Aerococcus urinaeequi,63.4,1.65,12.5,1139797,2909
+Sg_WCJ11_5,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Propionibacteriales,f__Propionibacteriaceae,g__Cutibacterium,s__Cutibacterium acnes,63.77,3.38,38.1,1664779,2030
+Sg_WCJ22_2,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter johnsonii,64.89,4.99,62.5,1742302,3171
+Sg_WCJ22_7,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,95.25,3.08,66.67,2296728,8871
+Sg_WDP21_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__QFNR01,s__,80.42,1.82,28.57,1015911,4000
+Sg_WDP22_2,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhizobiales,f__Rhizobiaceae,g__Ochrobactrum,s__Ochrobactrum anthropi,61.87,1.52,50,3364638,2141
+Sg_WJC11_1,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Streptococcaceae,g__Streptococcus,s__Streptococcus thermophilus,98.53,0.23,50,1725693,32738
+Sg_WJC21_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Neisseriaceae,g__Neisseria,s__Neisseria cerebrosa,71.18,3.55,60.87,1699674,2138
+Sg_WMJ12_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Xanthomonadales,f__Xanthomonadaceae,g__Stenotrophomonas,s__Stenotrophomonas maltophilia_AM,100,0,0,4798763,709155
+Sg_WMJ21_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter johnsonii,56.57,1.26,88.89,1583460,2562
+Sg_WMJ21_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Pseudomonadaceae,g__Pseudomonas_E,s__Pseudomonas_E putida_A,99.39,0.05,0,6199981,456753
+Sg_WMJ22_4,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Microbacteriaceae,g__Microbacterium,s__Microbacterium maritypicum,98.23,0.65,50,3647040,22605
+Sg_WRH11_11,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Mycobacteriales,f__Mycobacteriaceae,g__Corynebacterium,s__Corynebacterium suicordis,98.99,0.9,0,2224678,236622
+Sg_WRH12_15,d__Bacteria,p__Chlamydiota,c__Chlamydiia,o__Chlamydiales,f__JAAZZY01,g__JAAZZY01,s__,59.22,2.07,20,1051797,1890
+Sg_WRH12_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Comamonas,s__Comamonas testosteroni_B,59.85,2.21,11.11,3444894,2899
+Sg_WRH12_9,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,87.66,3.49,89.47,2677340,5854
+Sg_WRH21_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Psychrobacter,s__Psychrobacter sanguinis,82.35,2.62,47.83,2363054,2953
+Sg_WSP12_11,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__,57.76,1.72,100,1643323,5253
+Sg_WSP12_4,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter johnsonii,82.06,2.65,94.74,2674481,8796
+Sg_WSP12_6,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Flavobacteriaceae,g__Flavobacterium,s__Flavobacterium sp017997335,99.29,2.96,21.43,3853928,32577
+Sg_WSQ11_3,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__,99.93,1.27,25,4260658,187338
+Sg_WSQ12_10,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Bacteroidales,f__Bacteroidaceae,g__Prevotella,s__Prevotella melaninogenica,72.79,4.41,68.29,2513654,2060
+Sg_WSQ12_3,d__Bacteria,p__Bacillota_C,c__Negativicutes,o__Veillonellales,f__Veillonellaceae,g__Veillonella,s__Veillonella parvula_A,74.38,1.12,25,1335272,4936
+Sg_WSQ12_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Moraxella_A,s__Moraxella_A osloensis,60.25,2.62,71.43,1254953,2662
+Sg_WSQ12_6,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Bacteroidales,f__Bacteroidaceae,g__Prevotella,s__Prevotella pallens,82.42,3.28,46.15,2046614,4677
+Sg_WXF12_10,d__Bacteria,p__Bacteroidota,c__Bacteroidia,o__Flavobacteriales,f__Weeksellaceae,g__Kaistella,s__Kaistella haifensis,58.49,3.89,46.15,1299771,1737
+Sg_WXF12_7,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter albensis,97.03,0.4,21.05,2873765,57088
+Sg_WXF21_4,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__Paracoccus,s__Paracoccus marcusii,92.6,3.39,72.73,3325965,8819
+Sg_WXF21_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Psychrobacter,s__Psychrobacter faecalis,86.93,4.03,81.82,2324401,6547
+Sg_WXF22_5,d__Bacteria,p__Pseudomonadota,c__Alphaproteobacteria,o__Rhodobacterales,f__Rhodobacteraceae,g__Paracoccus,s__Paracoccus marcusii,59.25,2.69,28.57,2020019,2670
+Sg_WXF22_6,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Psychrobacter,s__Psychrobacter faecalis,63.52,2.36,29.41,1593338,1826
+Sg_WYJ12_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Pseudomonadales,f__Moraxellaceae,g__Acinetobacter,s__Acinetobacter johnsonii,72.17,3.11,63.33,2081500,1805
+Sg_WYJ21_4,d__Bacteria,p__Bacillota,c__Bacilli,o__Lactobacillales,f__Lactobacillaceae,g__Leuconostoc,s__Leuconostoc mesenteroides,82.8,0.53,0,1399848,13584
+Sg_WYJ22_1,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Burkholderia,s__Burkholderia contaminans,100,0.13,0,8262002,214448
+Sg_WYJ22_5,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae,g__Herbaspirillum,s__Herbaspirillum huttiense,98.68,0,0,5640890,267644
+Sg_WYJ22_7,d__Bacteria,p__Actinomycetota,c__Actinomycetia,o__Actinomycetales,f__Microbacteriaceae,g__Leifsonia,s__,96.62,2.62,15.38,3994908,8253
+Sg_WYJ22_8,d__Bacteria,p__Pseudomonadota,c__Gammaproteobacteria,o__Burkholderiales,f__Burkholderiaceae_B,g__Comamonas,s__Comamonas testosteroni_B,99.3,0.15,0,5284210,198188
