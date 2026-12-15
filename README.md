@@ -1,4 +1,4 @@
-# Ecology and Environmental Associations of Human Pathogenic Bacteria in Metro Carriages
+# Ecology and Environmental Associations of HPB
 
 This repository provides the metadata and machine learning code supporting the study of putative human pathogenic bacteria in metro carriages.
 
